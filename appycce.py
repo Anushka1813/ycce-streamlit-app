@@ -22,7 +22,7 @@ st.bar_chart(df)
 
 # SideBar, Image & Vedio
 st.subheader("Display Image")
-st.image("C:\\Users\\Admin\\Downloads\\istockphoto-517188688-612x612.jpg", caption="Nature Image")
+st.image("istockphoto-517188688-612x612.jpg", caption="Nature Image")
 st.video("https://www.youtube.com/watch?v=hlWiI4xVXKY&list=RDhlWiI4xVXKY&start_radio=1")
 
 
